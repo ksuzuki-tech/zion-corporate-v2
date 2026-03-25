@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>株式会社ZiON | 個性を、纏う。</title>
+  <meta name="description" content="株式会社ZiONは、韓国風ファッションを中心としたアパレルEC事業を展開。8つのブランドで、あなたの個性を彩ります。" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', '"Hiragino Kaku Gothic ProN"', '"Noto Sans JP"', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    .gradient-text {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes bounceSlow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+    .animate-fade-in { animation: fadeIn 1s ease-out forwards; }
+    .animate-fade-in-delay { animation: fadeIn 1s ease-out 0.3s forwards; opacity: 0; }
+    .animate-fade-in-delay2 { animation: fadeIn 1s ease-out 0.6s forwards; opacity: 0; }
+    .animate-bounce-slow { animation: bounceSlow 1.5s ease-in-out infinite; }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-gray-900 font-sans antialiased overflow-x-hidden">
+
+  <!-- ===== HEADER ===== -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between h-20">
+      <a href="#" class="text-2xl font-bold tracking-[0.2em] text-black">
+        Zi<span class="gradient-text">O</span>N
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#brands" class="text-xs tracking-[0.2em] text-black/50 hover:text-black transition-colors">BRANDS</a>
+        <a href="#about" class="text-xs tracking-[0.2em] text-black/50 hover:text-black transition-colors">ABOUT</a>
+        <a href="#recruit" class="text-xs tracking-[0.2em] text-black/50 hover:text-black transition-colors">RECRUIT</a>
+        <a href="#company" class="text-xs tracking-[0.2em] text-black/50 hover:text-black transition-colors">COMPANY</a>
+        <a href="#contact" class="text-xs tracking-[0.2em] text-black/50 hover:text-black transition-colors">CONTACT</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden w-8 h-8 flex flex-col items-center justify-center gap-1.5" aria-label="メニュー">
+        <span class="block w-6 h-px bg-black transition-all"></span>
+        <span class="block w-6 h-px bg-black transition-all"></span>
+        <span class="block w-6 h-px bg-black transition-all"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 bg-black/95 backdrop-blur-xl flex items-center justify-center hidden">
+    <nav class="flex flex-col items-center gap-8">
+      <a href="#brands" class="text-2xl tracking-[0.3em] text-white/80 hover:text-white transition-colors menu-link">BRANDS</a>
+      <a href="#about" class="text-2xl tracking-[0.3em] text-white/80 hover:text-white transition-colors menu-link">ABOUT</a>
+      <a href="#recruit" class="text-2xl tracking-[0.3em] text-white/80 hover:text-white transition-colors menu-link">RECRUIT</a>
+      <a href="#company" class="text-2xl tracking-[0.3em] text-white/80 hover:text-white transition-colors menu-link">COMPANY</a>
+      <a href="#contact" class="text-2xl tracking-[0.3em] text-white/80 hover:text-white transition-colors menu-link">CONTACT</a>
+    </nav>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-white">
+    <div class="absolute inset-0 overflow-hidden">
+      <div class="absolute top-0 right-0 w-[40vw] max-w-[500px] aspect-square bg-purple-200/40 rounded-full blur-[120px]"></div>
+      <div class="absolute bottom-0 left-0 w-[35vw] max-w-[400px] aspect-square bg-pink-200/30 rounded-full blur-[120px]"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[50vw] max-w-[600px] aspect-square bg-blue-100/20 rounded-full blur-[150px]"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-8">
+      <p class="animate-fade-in text-[11px] md:text-xs tracking-[0.5em] text-black/30 mb-10">株式会社ZiON</p>
+      <h1 class="animate-fade-in-delay text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.15]" style="letter-spacing:-0.02em">
+        <span class="block">個性を、</span>
+        <span class="block mt-3 gradient-text">纏う。</span>
+      </h1>
+      <p class="animate-fade-in-delay2 mt-10 text-xs md:text-sm text-black/30 tracking-[0.4em]">WEAR YOUR IDENTITY</p>
+      <div class="animate-fade-in-delay2 mt-14 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#brands" class="px-8 py-3.5 bg-black text-white text-[11px] tracking-[0.2em] font-medium rounded-full hover:bg-black/80 transition-colors">VIEW BRANDS</a>
+        <a href="#about" class="px-8 py-3.5 border border-black/12 text-[11px] tracking-[0.2em] text-black/45 rounded-full hover:text-black hover:border-black/25 transition-all">LEARN MORE</a>
+      </div>
+    </div>
+
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3">
+      <span class="text-[9px] tracking-[0.4em] text-black/20">SCROLL</span>
+      <div class="w-px h-8 bg-gradient-to-b from-black/20 to-transparent animate-bounce-slow"></div>
+    </div>
+  </section>
+
+  <div class="w-full h-px bg-gradient-to-r from-transparent via-black/8 to-transparent"></div>
+
+  <!-- ===== BRANDS ===== -->
+  <section id="brands" class="py-24 md:py-36 px-6 lg:px-12 bg-gray-50/60">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-16 md:mb-20">
+        <p class="text-[10px] tracking-[0.4em] text-black/25 mb-5">— 01</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-black mb-5" style="letter-spacing:-0.01em">OUR BRANDS</h2>
+        <p class="text-[13px] md:text-[15px] text-black/35 max-w-xl">8つのブランドが、あなたの個性を彩る。</p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-6">
+        <!-- charme -->
+        <a href="https://charmeofficial.site" target="_blank" rel="noopener" class="group block">
+          <div class="relative aspect-[3/4] bg-white border border-black/5 rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-500">
+            <div class="absolute top-0 inset-x-0 h-1 bg-pink-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-8 py-6">
+              <div class="flex-1 flex items-center justify-center w-full"><img src="brands/charme.png" alt="charme" class="max-w-[75%] max-h-14 md:max-h-16 object-contain"></div>
+              <p class="text-[10px] text-black/25 tracking-[0.15em] text-center">エレガンスとモダンの融合</p>
+            </div>
+          </div>
+        </a>
+        <!-- SUTORE -->
+        <a href="https://sutoreofficial.com" target="_blank" rel="noopener" class="group block">
+          <div class="relative aspect-[3/4] bg-white border border-black/5 rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-500">
+            <div class="absolute top-0 inset-x-0 h-1 bg-violet-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-8 py-6">
+              <div class="flex-1 flex items-center justify-center w-full"><img src="brands/SUTORE.png" alt="SUTORE" class="max-w-[75%] max-h-14 md:max-h-16 object-contain"></div>
+              <p class="text-[10px] text-black/25 tracking-[0.15em] text-center">ストリートの新定義</p>
+            </div>
+          </div>
+        </a>
+        <!-- SAREON -->
+        <a href="https://sareon.jp" target="_blank" rel="noopener" class="group block">
+          <div class="relative aspect-[3/4] bg-white border border-black/5 rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-500">
+            <div class="absolute top-0 inset-x-0 h-1 bg-violet-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-8 py-6">
+              <div class="flex-1 flex items-center justify-center w-full"><img src="brands/SAREON.png" alt="SAREON" class="max-w-[75%] max-h-14 md:max-h-16 object-contain"></div>
+              <p class="text-[10px] text-black/25 tracking-[0.15em] text-center">洗練された日常着</p>
+            </div>
+          </div>
+        </a>
+        <!-- Mearicheek -->
+        <a href="https://mearicheek.com" target="_blank" rel="noopener" class="group block">
+          <div class="relative aspect-[3/4] bg-white border border-black/5 rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-500">
+            <div class="absolute top-0 inset-x-0 h-1 bg-amber-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-8 py-6">
+              <div class="flex-1 flex items-center justify-center w-full"><img src="brands/Mearicheek.png" alt="Mearicheek" class="max-w-[75%] max-h-14 md:max-h-16 object-contain invert"></div>
+              <p class="text-[10px] text-black/25 tracking-[0.15em] text-center">遊び心あるスタイル</p>
+            </div>
+          </div>
+        </a>
+        <!-- 100StarS -->
+        <a href="https://100starsofficial.com" target="_blank" rel="noopener" class="group block">
+          <div class="relative aspect-[3/4] bg-white border border-black/5 rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-500">
+            <div class="absolute top-0 inset-x-0 h-1 bg-red-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-8 py-6">
+              <div class="flex-1 flex items-center justify-center w-full"><img src="brands/100StarS.png" alt="100StarS" class="max-w-[75%] max-h-14 md:max-h-16 object-contain"></div>
+              <p class="text-[10px] text-black/25 tracking-[0.15em] text-center">大胆な自己表現</p>
+            </div>
+          </div>
+        </a>
+        <!-- SLAMZ -->
+        <a href="https://slamz.jp" target="_blank" rel="noopener" class="group block">
+          <div class="relative aspect-[3/4] bg-white border border-black/5 rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-500">
+            <div class="absolute top-0 inset-x-0 h-1 bg-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-8 py-6">
+              <div class="flex-1 flex items-center justify-center w-full"><img src="brands/SLAMZ.png" alt="SLAMZ" class="max-w-[75%] max-h-14 md:max-h-16 object-contain"></div>
+              <p class="text-[10px] text-black/25 tracking-[0.15em] text-center">アクティブ＆クール</p>
+            </div>
+          </div>
+        </a>
+        <!-- GEEK -->
+        <a href="https://geek-official.site" target="_blank" rel="noopener" class="group block">
+          <div class="relative aspect-[3/4] bg-white border border-black/5 rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-500">
+            <div class="absolute top-0 inset-x-0 h-1 bg-blue-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-8 py-6">
+              <div class="flex-1 flex items-center justify-center w-full"><img src="brands/GEEK.png" alt="GEEK" class="max-w-[75%] max-h-14 md:max-h-16 object-contain"></div>
+              <p class="text-[10px] text-black/25 tracking-[0.15em] text-center">カルチャーを纏う</p>
+            </div>
+          </div>
+        </a>
+        <!-- WEVIA -->
+        <a href="https://www.wevia.jp" target="_blank" rel="noopener" class="group block">
+          <div class="relative aspect-[3/4] bg-white border border-black/5 rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-500">
+            <div class="absolute top-0 inset-x-0 h-1 bg-emerald-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-4 md:px-8 py-6">
+              <div class="flex-1 flex items-center justify-center w-full"><img src="brands/WEVIA.png" alt="WEVIA" class="max-w-[75%] max-h-14 md:max-h-16 object-contain"></div>
+              <p class="text-[10px] text-black/25 tracking-[0.15em] text-center">ナチュラル＆ミニマル</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="w-full h-px bg-gradient-to-r from-transparent via-black/8 to-transparent"></div>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="py-24 md:py-36 px-6 lg:px-12 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-16 md:mb-20">
+        <p class="text-[10px] tracking-[0.4em] text-black/25 mb-5">— 02</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-black mb-5" style="letter-spacing:-0.01em">ABOUT US</h2>
+        <p class="text-[13px] md:text-[15px] text-black/35 max-w-xl">ファッションで、世界を変える。</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
+        <div>
+          <p class="text-[15px] md:text-base text-black/60 leading-[1.9]">
+            株式会社ZiONは、韓国風ファッションを中心としたアパレルEC事業を展開するスタートアップです。
+          </p>
+          <p class="mt-7 text-[13px] md:text-sm text-black/40 leading-[1.9]">
+            「個性を、纏う。」をコンセプトに、一人ひとりが自分らしいスタイルを見つけられる場所を創造。Shopifyプラットフォームを活用した8つのブランドで、韓国の最新トレンドを日本に届けています。
+          </p>
+          <p class="mt-7 text-[13px] md:text-sm text-black/40 leading-[1.9]">
+            私たちは単に服を売るのではなく、ファッションを通じて自己表現の可能性を広げ、一人ひとりの個性が輝く社会の実現を目指しています。
+          </p>
+          <div class="mt-14 flex items-center gap-6">
+            <div class="h-px flex-1 bg-gradient-to-r from-purple-300/25 to-transparent"></div>
+            <span class="text-[10px] tracking-[0.4em] text-black/15">SINCE 2026</span>
+          </div>
+        </div>
+
+        <div class="space-y-5">
+          <div class="group p-7 border border-black/5 bg-gray-50/50 rounded-xl hover:bg-white hover:shadow-md transition-all duration-500">
+            <div class="flex items-start gap-5">
+              <span class="text-2xl font-bold text-black/5 group-hover:text-purple-400/25 transition-colors font-mono mt-0.5">01</span>
+              <div>
+                <h3 class="text-[13px] font-bold text-black mb-2.5 tracking-wide">韓国トレンドの発信</h3>
+                <p class="text-[12px] text-black/35 leading-[1.8]">最先端の韓国ファッションを厳選し、日本のマーケットに最適化。常にトレンドの半歩先を行くセレクションを提供します。</p>
+              </div>
+            </div>
+          </div>
+          <div class="group p-7 border border-black/5 bg-gray-50/50 rounded-xl hover:bg-white hover:shadow-md transition-all duration-500">
+            <div class="flex items-start gap-5">
+              <span class="text-2xl font-bold text-black/5 group-hover:text-purple-400/25 transition-colors font-mono mt-0.5">02</span>
+              <div>
+                <h3 class="text-[13px] font-bold text-black mb-2.5 tracking-wide">Shopify ECプラットフォーム</h3>
+                <p class="text-[12px] text-black/35 leading-[1.8]">最新のECテクノロジーを活用し、シームレスなショッピング体験を実現。8つのブランドそれぞれに最適化されたストアを運営。</p>
+              </div>
+            </div>
+          </div>
+          <div class="group p-7 border border-black/5 bg-gray-50/50 rounded-xl hover:bg-white hover:shadow-md transition-all duration-500">
+            <div class="flex items-start gap-5">
+              <span class="text-2xl font-bold text-black/5 group-hover:text-purple-400/25 transition-colors font-mono mt-0.5">03</span>
+              <div>
+                <h3 class="text-[13px] font-bold text-black mb-2.5 tracking-wide">マルチブランド戦略</h3>
+                <p class="text-[12px] text-black/35 leading-[1.8]">多様なスタイルとターゲットに合わせた8ブランドの展開。一人ひとりの個性に寄り添うファッションを届けます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="w-full h-px bg-gradient-to-r from-transparent via-black/8 to-transparent"></div>
+
+  <!-- ===== RECRUIT ===== -->
+  <section id="recruit" class="py-24 md:py-36 px-6 lg:px-12 relative overflow-hidden bg-gray-50/60">
+    <div class="absolute inset-0 overflow-hidden">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[50vw] max-w-[500px] aspect-[2/1] bg-purple-200/20 rounded-full blur-[100px]"></div>
+    </div>
+    <div class="max-w-4xl mx-auto relative z-10">
+      <div class="border border-black/5 bg-white rounded-2xl px-8 py-16 md:px-16 md:py-24 lg:px-24 lg:py-28 text-center shadow-sm">
+        <p class="text-[10px] tracking-[0.4em] text-black/25 mb-8">— 03 RECRUIT</p>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-[1.3] text-black" style="letter-spacing:-0.01em">
+          あなたの感性を、<br><span class="gradient-text">ビジネスに。</span>
+        </h2>
+        <p class="mt-8 text-[13px] md:text-sm text-black/35 max-w-lg mx-auto leading-[1.9]">
+          ZiONでは、ファッションへの情熱を持つ仲間を募集しています。EC運営、バイイング、マーケティング、クリエイティブ——あなたのスキルと感性で、ブランドの未来を一緒に創りませんか。
+        </p>
+        <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#contact" class="px-9 py-3.5 bg-black text-white text-[11px] tracking-[0.2em] font-medium rounded-full hover:bg-black/80 transition-colors">ENTRY</a>
+          <a href="#contact" class="px-9 py-3.5 border border-black/12 text-[11px] tracking-[0.2em] text-black/45 rounded-full hover:text-black hover:border-black/25 transition-all">お問い合わせ</a>
+        </div>
+        <div class="mt-14 flex flex-wrap items-center justify-center gap-3">
+          <span class="px-4 py-2 text-[10px] tracking-[0.1em] text-black/30 border border-black/6 rounded-full">ECオペレーション</span>
+          <span class="px-4 py-2 text-[10px] tracking-[0.1em] text-black/30 border border-black/6 rounded-full">バイヤー</span>
+          <span class="px-4 py-2 text-[10px] tracking-[0.1em] text-black/30 border border-black/6 rounded-full">SNSマーケティング</span>
+          <span class="px-4 py-2 text-[10px] tracking-[0.1em] text-black/30 border border-black/6 rounded-full">Webデザイン</span>
+          <span class="px-4 py-2 text-[10px] tracking-[0.1em] text-black/30 border border-black/6 rounded-full">カスタマーサポート</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="w-full h-px bg-gradient-to-r from-transparent via-black/8 to-transparent"></div>
+
+  <!-- ===== COMPANY ===== -->
+  <section id="company" class="py-24 md:py-36 px-6 lg:px-12 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="mb-16 md:mb-20">
+        <p class="text-[10px] tracking-[0.4em] text-black/25 mb-5">— 04</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-black mb-5" style="letter-spacing:-0.01em">COMPANY</h2>
+        <p class="text-[13px] md:text-[15px] text-black/35">会社概要</p>
+      </div>
+
+      <div class="border border-black/5 bg-gray-50/30 rounded-xl overflow-hidden">
+        <div class="flex flex-col md:flex-row border-b border-black/5">
+          <div class="md:w-48 lg:w-56 px-6 py-5 md:py-6 text-[11px] tracking-[0.15em] text-black/30 bg-gray-50/50 shrink-0 font-medium">会社名</div>
+          <div class="px-6 pb-5 md:py-6 text-[13px] text-black/60">株式会社ZiON</div>
+        </div>
+        <div class="flex flex-col md:flex-row border-b border-black/5">
+          <div class="md:w-48 lg:w-56 px-6 py-5 md:py-6 text-[11px] tracking-[0.15em] text-black/30 bg-gray-50/50 shrink-0 font-medium">英文表記</div>
+          <div class="px-6 pb-5 md:py-6 text-[13px] text-black/60">ZiON Inc.</div>
+        </div>
+        <div class="flex flex-col md:flex-row border-b border-black/5">
+          <div class="md:w-48 lg:w-56 px-6 py-5 md:py-6 text-[11px] tracking-[0.15em] text-black/30 bg-gray-50/50 shrink-0 font-medium">設立</div>
+          <div class="px-6 pb-5 md:py-6 text-[13px] text-black/60">2026年3月</div>
+        </div>
+        <div class="flex flex-col md:flex-row border-b border-black/5">
+          <div class="md:w-48 lg:w-56 px-6 py-5 md:py-6 text-[11px] tracking-[0.15em] text-black/30 bg-gray-50/50 shrink-0 font-medium">代表取締役</div>
+          <div class="px-6 pb-5 md:py-6 text-[13px] text-black/60">鈴木 耕平</div>
+        </div>
+        <div class="flex flex-col md:flex-row border-b border-black/5">
+          <div class="md:w-48 lg:w-56 px-6 py-5 md:py-6 text-[11px] tracking-[0.15em] text-black/30 bg-gray-50/50 shrink-0 font-medium">事業内容</div>
+          <div class="px-6 pb-5 md:py-6 text-[13px] text-black/60">アパレルEC事業（韓国風ファッション、Shopify EC販売）</div>
+        </div>
+        <div class="flex flex-col md:flex-row border-b border-black/5">
+          <div class="md:w-48 lg:w-56 px-6 py-5 md:py-6 text-[11px] tracking-[0.15em] text-black/30 bg-gray-50/50 shrink-0 font-medium">所在地</div>
+          <div class="px-6 pb-5 md:py-6 text-[13px] text-black/60">〒105-0012 東京都港区芝大門2-1-16 +SHIFT SHIBADAIMON</div>
+        </div>
+        <div class="flex flex-col md:flex-row">
+          <div class="md:w-48 lg:w-56 px-6 py-5 md:py-6 text-[11px] tracking-[0.15em] text-black/30 bg-gray-50/50 shrink-0 font-medium">ブランド数</div>
+          <div class="px-6 pb-5 md:py-6 text-[13px] text-black/60">8ブランド</div>
+        </div>
+      </div>
+
+      <div class="mt-8 border border-black/5 bg-gray-50/30 rounded-xl h-56 md:h-72 flex items-center justify-center">
+        <div class="text-center">
+          <p class="text-black/20 text-xs tracking-[0.2em]">📍 MAP</p>
+          <p class="text-black/30 text-[13px] mt-3">東京都港区芝大門2-1-16 +SHIFT SHIBADAIMON</p>
+          <a href="https://maps.google.com/?q=東京都港区芝大門2-1-16" target="_blank" rel="noopener" class="inline-block mt-4 px-6 py-2 text-[11px] tracking-[0.15em] text-black/40 border border-black/10 rounded-full hover:text-black hover:border-black/25 transition-all">Google Mapsで開く →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="w-full h-px bg-gradient-to-r from-transparent via-black/8 to-transparent"></div>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="py-24 md:py-36 px-6 lg:px-12 bg-gray-50/60">
+    <div class="max-w-2xl mx-auto">
+      <div class="mb-16 md:mb-20">
+        <p class="text-[10px] tracking-[0.4em] text-black/25 mb-5">— 05</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-black mb-5" style="letter-spacing:-0.01em">CONTACT</h2>
+        <p class="text-[13px] md:text-[15px] text-black/35">お問い合わせ</p>
+      </div>
+
+      <form onsubmit="event.preventDefault();alert('お問い合わせありがとうございます。（デモ）');" class="space-y-7">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+          <div>
+            <label class="block text-[11px] tracking-[0.15em] text-black/28 mb-3 font-medium">お名前 *</label>
+            <input type="text" required placeholder="山田 太郎" class="w-full bg-white border border-black/8 rounded-lg px-5 py-4 text-[13px] text-black placeholder-black/20 focus:outline-none focus:border-black/20 focus:ring-2 focus:ring-purple-100 transition-all">
+          </div>
+          <div>
+            <label class="block text-[11px] tracking-[0.15em] text-black/28 mb-3 font-medium">メールアドレス *</label>
+            <input type="email" required placeholder="example@email.com" class="w-full bg-white border border-black/8 rounded-lg px-5 py-4 text-[13px] text-black placeholder-black/20 focus:outline-none focus:border-black/20 focus:ring-2 focus:ring-purple-100 transition-all">
+          </div>
+        </div>
+        <div>
+          <label class="block text-[11px] tracking-[0.15em] text-black/28 mb-3 font-medium">件名</label>
+          <select class="w-full bg-white border border-black/8 rounded-lg px-5 py-4 text-[13px] text-black appearance-none cursor-pointer focus:outline-none focus:border-black/20 focus:ring-2 focus:ring-purple-100 transition-all">
+            <option value="">選択してください</option>
+            <option>一般的なお問い合わせ</option>
+            <option>事業に関するお問い合わせ</option>
+            <option>採用に関するお問い合わせ</option>
+            <option>メディア・プレスに関するお問い合わせ</option>
+            <option>その他</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[11px] tracking-[0.15em] text-black/28 mb-3 font-medium">メッセージ *</label>
+          <textarea required rows="6" placeholder="お問い合わせ内容をご記入ください" class="w-full bg-white border border-black/8 rounded-lg px-5 py-4 text-[13px] text-black placeholder-black/20 resize-none focus:outline-none focus:border-black/20 focus:ring-2 focus:ring-purple-100 transition-all"></textarea>
+        </div>
+        <button type="submit" class="w-full md:w-auto px-12 py-4 bg-black text-white text-[11px] tracking-[0.2em] font-medium rounded-full hover:bg-black/80 transition-colors">SEND MESSAGE</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="border-t border-black/4 bg-white">
+    <div class="max-w-6xl mx-auto px-8 lg:px-12 py-20">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+        <div>
+          <span class="text-xl font-bold tracking-[0.2em] text-black">Zi<span class="gradient-text">O</span>N</span>
+          <p class="mt-6 text-[12px] text-black/35 leading-[1.9]">韓国風ファッションを中心としたアパレルEC事業を展開。8つのブランドで、あなたの個性を彩ります。</p>
+        </div>
+        <div>
+          <h4 class="text-[10px] tracking-[0.3em] text-black/30 mb-7 font-medium">NAVIGATION</h4>
+          <nav class="flex flex-col gap-4">
+            <a href="#brands" class="text-[12px] text-black/40 hover:text-black transition-colors">BRANDS</a>
+            <a href="#about" class="text-[12px] text-black/40 hover:text-black transition-colors">ABOUT</a>
+            <a href="#recruit" class="text-[12px] text-black/40 hover:text-black transition-colors">RECRUIT</a>
+            <a href="#company" class="text-[12px] text-black/40 hover:text-black transition-colors">COMPANY</a>
+            <a href="#contact" class="text-[12px] text-black/40 hover:text-black transition-colors">CONTACT</a>
+          </nav>
+        </div>
+        <div>
+          <h4 class="text-[10px] tracking-[0.3em] text-black/30 mb-7 font-medium">CONTACT</h4>
+          <p class="text-[12px] text-black/30 leading-[1.9]">
+            〒105-0012<br>東京都港区芝大門2-1-16<br>+SHIFT SHIBADAIMON
+          </p>
+        </div>
+      </div>
+      <div class="mt-20 pt-8 border-t border-black/4 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-[10px] text-black/25">&copy; 2026 株式会社ZiON. All rights reserved.</p>
+        <p class="text-[10px] text-black/15 tracking-[0.2em]">FASHION FORWARD. ALWAYS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Header scroll effect
+    window.addEventListener('scroll', () => {
+      const h = document.getElementById('header');
+      if (window.scrollY > 50) {
+        h.classList.add('bg-white/80', 'backdrop-blur-xl', 'border-b', 'border-black/5', 'shadow-sm');
+        h.classList.remove('bg-transparent');
+      } else {
+        h.classList.remove('bg-white/80', 'backdrop-blur-xl', 'border-b', 'border-black/5', 'shadow-sm');
+        h.classList.add('bg-transparent');
+      }
+    });
+
+    // Mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('.menu-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+  </script>
+</body>
+</html>
